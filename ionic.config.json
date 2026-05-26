@@ -1,0 +1,7 @@
+{
+  "name": "miapp-pos",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
